@@ -1,0 +1,43 @@
+# Flutter/Dart generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# Android/Gradle generated files
+.gradle/
+android/.gradle/
+android/app/build/
+android/flutter-plugin-m2/
+android/local.properties
+
+# iOS/macOS generated files
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+macos/Pods/
+macos/Flutter/ephemeral/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Build artifacts and archives
+*.apk
+*.aab
+*.ipa
+*.app
+*.zip
+
+# Local presentation previews
+submission/preview/

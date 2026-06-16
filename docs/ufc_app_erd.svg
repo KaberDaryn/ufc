@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1180" viewBox="0 0 1700 1180">
+  <defs>
+    <style>
+      .bg { fill: #f6f8fb; }
+      .table { fill: #ffffff; stroke: #2d3748; stroke-width: 2; }
+      .header { fill: #23364d; }
+      .headerText { fill: #ffffff; font: 700 18px "Segoe UI", Arial, sans-serif; letter-spacing: .5px; }
+      .field { fill: #1f2937; font: 14px "Consolas", "Courier New", monospace; }
+      .pk { fill: #9f1239; font-weight: 700; }
+      .fk { fill: #1d4ed8; font-weight: 700; }
+      .line { fill: none; stroke: #111827; stroke-width: 2; }
+      .lineSoft { fill: none; stroke: #4b5563; stroke-width: 2; stroke-dasharray: 8 6; }
+      .rel { fill: #111827; font: 13px "Segoe UI", Arial, sans-serif; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .title { fill: #111827; font: 800 30px "Segoe UI", Arial, sans-serif; letter-spacing: .8px; }
+      .subtitle { fill: #475569; font: 15px "Segoe UI", Arial, sans-serif; }
+      .symbol { fill: #111827; font: 700 18px "Consolas", "Courier New", monospace; }
+      .legendText { fill: #1f2937; font: 14px "Segoe UI", Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1700" height="1180"/>
+  <text class="title" x="58" y="50">UFC APP CROW'S FOOT ER DIAGRAM</text>
+  <text class="subtitle" x="58" y="76">Assignment 6 ERD: table entities, PK/FK fields, and Crow's Foot cardinalities.</text>
+
+  <!-- Relationship lines are drawn behind entities. Endpoint notation follows Crow's Foot symbols: || = exactly one, o{ = zero or many, |{ = one or many. -->
+  <g id="relationships">
+    <!-- APP_USER to SEARCH_HISTORY -->
+    <path class="line" d="M 220 285 L 220 405"/>
+    <text class="symbol" x="205" y="308">||</text>
+    <text class="symbol" x="203" y="397">o{</text>
+    <text class="rel" x="232" y="350">searches</text>
+
+    <!-- APP_USER to FAVORITE -->
+    <path class="line" d="M 365 178 L 500 178 L 500 840 L 380 840"/>
+    <text class="symbol" x="376" y="172">||</text>
+    <text class="symbol" x="386" y="835">o{</text>
+    <text class="rel" x="508" y="520">saves</text>
+
+    <!-- WEIGHT_CLASS to FIGHTER -->
+    <path class="line" d="M 790 245 L 790 360"/>
+    <text class="symbol" x="775" y="268">||</text>
+    <text class="symbol" x="773" y="352">o{</text>
+    <text class="rel" x="802" y="315">classifies</text>
+
+    <!-- VENUE to UFC_EVENT -->
+    <path class="line" d="M 1370 232 L 1370 360"/>
+    <text class="symbol" x="1355" y="255">||</text>
+    <text class="symbol" x="1353" y="352">o{</text>
+    <text class="rel" x="1382" y="306">hosts</text>
+
+    <!-- UFC_EVENT to FIGHT -->
+    <path class="line" d="M 1370 535 L 1370 735"/>
+    <text class="symbol" x="1355" y="560">||</text>
+    <text class="symbol" x="1353" y="727">|{</text>
+    <text class="rel" x="1382" y="642">contains</text>
+
+    <!-- WEIGHT_CLASS to FIGHT -->
+    <path class="line" d="M 955 155 L 1110 155 L 1110 860 L 1190 860"/>
+    <text class="symbol" x="965" y="149">||</text>
+    <text class="symbol" x="1163" y="855">o{</text>
+    <text class="rel" x="1118" y="508">classifies fight</text>
+
+    <!-- FIGHT to FIGHT_PARTICIPANT -->
+    <path class="line" d="M 1190 840 L 945 840"/>
+    <text class="symbol" x="1165" y="834">||</text>
+    <text class="symbol" x="948" y="834">|{</text>
+    <text class="rel" x="1010" y="824">has participants</text>
+
+    <!-- FIGHTER to FIGHT_PARTICIPANT -->
+    <path class="line" d="M 790 625 L 790 760"/>
+    <text class="symbol" x="775" y="648">||</text>
+    <text class="symbol" x="773" y="752">o{</text>
+    <text class="rel" x="802" y="700">participates in</text>
+
+    <!-- FIGHTER to FAVORITE -->
+    <path class="line" d="M 610 500 L 500 500 L 500 880 L 380 880"/>
+    <text class="symbol" x="584" y="494">||</text>
+    <text class="symbol" x="386" y="875">o{</text>
+    <text class="rel" x="410" y="486">favorited as fighter</text>
+
+    <!-- UFC_EVENT to FAVORITE -->
+    <path class="line" d="M 1190 455 L 1055 455 L 1055 1020 L 220 1020 L 220 925"/>
+    <text class="symbol" x="1162" y="449">||</text>
+    <text class="symbol" x="204" y="945">o{</text>
+    <text class="rel" x="835" y="1008">favorited as event</text>
+
+    <!-- FIGHTER winner to FIGHT -->
+    <path class="lineSoft" d="M 955 470 L 1045 470 L 1045 785 L 1190 785"/>
+    <text class="symbol" x="965" y="464">||</text>
+    <text class="symbol" x="1162" y="779">o|</text>
+    <text class="rel" x="1055" y="625">wins (nullable)</text>
+  </g>
+
+  <!-- APP_USER -->
+  <g transform="translate(55 110)">
+    <rect class="table" x="0" y="0" width="330" height="175" rx="4"/>
+    <rect class="header" x="0" y="0" width="330" height="38" rx="4"/>
+    <text class="headerText" x="16" y="25">APP_USER</text>
+    <text class="field pk" x="16" y="64">PK  user_id</text>
+    <text class="field" x="16" y="88">    username</text>
+    <text class="field" x="16" y="112">    email</text>
+    <text class="field" x="16" y="136">    created_at</text>
+    <text class="field" x="16" y="160">    selected_tab_index, theme_mode</text>
+  </g>
+
+  <!-- SEARCH_HISTORY -->
+  <g transform="translate(55 405)">
+    <rect class="table" x="0" y="0" width="330" height="170" rx="4"/>
+    <rect class="header" x="0" y="0" width="330" height="38" rx="4"/>
+    <text class="headerText" x="16" y="25">SEARCH_HISTORY</text>
+    <text class="field pk" x="16" y="64">PK  search_id</text>
+    <text class="field fk" x="16" y="88">FK  user_id</text>
+    <text class="field" x="16" y="112">    query_text</text>
+    <text class="field" x="16" y="136">    search_type</text>
+    <text class="field" x="16" y="160">    searched_at</text>
+  </g>
+
+  <!-- FAVORITE -->
+  <g transform="translate(55 755)">
+    <rect class="table" x="0" y="0" width="330" height="170" rx="4"/>
+    <rect class="header" x="0" y="0" width="330" height="38" rx="4"/>
+    <text class="headerText" x="16" y="25">FAVORITE</text>
+    <text class="field pk" x="16" y="64">PK  favorite_id</text>
+    <text class="field fk" x="16" y="88">FK  user_id</text>
+    <text class="field fk" x="16" y="112">FK  fighter_id nullable</text>
+    <text class="field fk" x="16" y="136">FK  event_id nullable</text>
+    <text class="field" x="16" y="160">    created_at</text>
+  </g>
+
+  <!-- WEIGHT_CLASS -->
+  <g transform="translate(625 70)">
+    <rect class="table" x="0" y="0" width="330" height="175" rx="4"/>
+    <rect class="header" x="0" y="0" width="330" height="38" rx="4"/>
+    <text class="headerText" x="16" y="25">WEIGHT_CLASS</text>
+    <text class="field pk" x="16" y="64">PK  weight_class_id</text>
+    <text class="field" x="16" y="88">    name</text>
+    <text class="field" x="16" y="112">    min_weight</text>
+    <text class="field" x="16" y="136">    max_weight</text>
+    <text class="field" x="16" y="160">    gender</text>
+  </g>
+
+  <!-- FIGHTER -->
+  <g transform="translate(625 360)">
+    <rect class="table" x="0" y="0" width="330" height="265" rx="4"/>
+    <rect class="header" x="0" y="0" width="330" height="38" rx="4"/>
+    <text class="headerText" x="16" y="25">FIGHTER</text>
+    <text class="field pk" x="16" y="64">PK  fighter_id</text>
+    <text class="field fk" x="16" y="88">FK  weight_class_id</text>
+    <text class="field" x="16" y="112">    full_name, nickname</text>
+    <text class="field" x="16" y="136">    image_url, record</text>
+    <text class="field" x="16" y="160">    wins, losses, draws</text>
+    <text class="field" x="16" y="184">    height, weight, reach</text>
+    <text class="field" x="16" y="208">    stance</text>
+    <text class="field" x="16" y="232">    country</text>
+  </g>
+
+  <!-- FIGHT_PARTICIPANT -->
+  <g transform="translate(625 760)">
+    <rect class="table" x="0" y="0" width="330" height="175" rx="4"/>
+    <rect class="header" x="0" y="0" width="330" height="38" rx="4"/>
+    <text class="headerText" x="16" y="25">FIGHT_PARTICIPANT</text>
+    <text class="field pk" x="16" y="64">PK  fight_participant_id</text>
+    <text class="field fk" x="16" y="88">FK  fight_id</text>
+    <text class="field fk" x="16" y="112">FK  fighter_id</text>
+    <text class="field" x="16" y="136">    corner</text>
+    <text class="field" x="16" y="160">    result</text>
+  </g>
+
+  <!-- VENUE -->
+  <g transform="translate(1205 70)">
+    <rect class="table" x="0" y="0" width="330" height="162" rx="4"/>
+    <rect class="header" x="0" y="0" width="330" height="38" rx="4"/>
+    <text class="headerText" x="16" y="25">VENUE</text>
+    <text class="field pk" x="16" y="64">PK  venue_id</text>
+    <text class="field" x="16" y="88">    name</text>
+    <text class="field" x="16" y="112">    city</text>
+    <text class="field" x="16" y="136">    country, capacity</text>
+  </g>
+
+  <!-- UFC_EVENT -->
+  <g transform="translate(1205 360)">
+    <rect class="table" x="0" y="0" width="330" height="175" rx="4"/>
+    <rect class="header" x="0" y="0" width="330" height="38" rx="4"/>
+    <text class="headerText" x="16" y="25">UFC_EVENT</text>
+    <text class="field pk" x="16" y="64">PK  event_id</text>
+    <text class="field fk" x="16" y="88">FK  venue_id</text>
+    <text class="field" x="16" y="112">    name</text>
+    <text class="field" x="16" y="136">    event_date, status</text>
+    <text class="field" x="16" y="160">    poster_url</text>
+  </g>
+
+  <!-- FIGHT -->
+  <g transform="translate(1205 735)">
+    <rect class="table" x="0" y="0" width="330" height="250" rx="4"/>
+    <rect class="header" x="0" y="0" width="330" height="38" rx="4"/>
+    <text class="headerText" x="16" y="25">FIGHT</text>
+    <text class="field pk" x="16" y="64">PK  fight_id</text>
+    <text class="field fk" x="16" y="88">FK  event_id</text>
+    <text class="field fk" x="16" y="112">FK  weight_class_id</text>
+    <text class="field fk" x="16" y="136">FK  winner_fighter_id nullable</text>
+    <text class="field" x="16" y="160">    scheduled_rounds</text>
+    <text class="field" x="16" y="184">    status, method</text>
+    <text class="field" x="16" y="208">    result_round</text>
+    <text class="field" x="16" y="232">    result_time</text>
+  </g>
+
+  <!-- Legend -->
+  <g transform="translate(55 990)">
+    <rect class="card" x="0" y="0" width="690" height="88" rx="8"/>
+    <text class="headerText" x="18" y="33" fill="#111827" style="fill:#111827">Crow's Foot Legend</text>
+    <text class="legendText" x="18" y="62">|| = exactly one</text>
+    <text class="legendText" x="180" y="62">o| = zero or one</text>
+    <text class="legendText" x="360" y="62">o{ = zero or many</text>
+    <text class="legendText" x="535" y="62">|{ = one or many</text>
+  </g>
+
+  <g transform="translate(805 990)">
+    <rect class="card" x="0" y="0" width="730" height="88" rx="8"/>
+    <text class="headerText" x="18" y="33" fill="#111827" style="fill:#111827">Many-to-many resolution</text>
+    <text class="legendText" x="18" y="62">FIGHT and FIGHTER are resolved through FIGHT_PARTICIPANT.</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "223149748890",
+    "project_id": "ufc-app-assignment7",
+    "storage_bucket": "ufc-app-assignment7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223149748890:android:351b8d46bcfa80ef4d6523",
+        "android_client_info": {
+          "package_name": "com.example.ufc_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDgWWB4CTO2NLqF8hiSbn5WbDvwp2FrQk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

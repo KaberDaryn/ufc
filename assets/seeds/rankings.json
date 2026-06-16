@@ -1,0 +1,132 @@
+{
+  "snapshotDate": "2026-04-11T00:00:00Z",
+  "lastUpdatedLabel": "Tuesday, Apr. 07",
+  "divisions": [
+    {
+      "slug": "mens-pound-for-pound",
+      "title": "Men's Pound-for-Pound",
+      "gender": "Men",
+      "champion": "Islam Makhachev",
+      "entries": [
+        {"rank": 1, "athleteSlug": "islam-makhachev", "name": "Islam Makhachev", "record": null, "note": "Champion"},
+        {"rank": 2, "athleteSlug": "ilia-topuria", "name": "Ilia Topuria", "record": null, "note": "Champion"},
+        {"rank": 3, "athleteSlug": "khamzat-chimaev", "name": "Khamzat Chimaev", "record": null, "note": "Champion"},
+        {"rank": 4, "athleteSlug": "alexander-volkanovski", "name": "Alexander Volkanovski", "record": null, "note": "Champion"},
+        {"rank": 5, "athleteSlug": "alex-pereira", "name": "Alex Pereira", "record": null, "note": "Former champion"},
+        {"rank": 6, "athleteSlug": "petr-yan", "name": "Petr Yan", "record": null, "note": "Former champion"},
+        {"rank": 7, "athleteSlug": "tom-aspinall", "name": "Tom Aspinall", "record": null, "note": "Champion"},
+        {"rank": 8, "athleteSlug": "merab-dvalishvili", "name": "Merab Dvalishvili", "record": null, "note": "Former champion"},
+        {"rank": 9, "athleteSlug": "alexandre-pantoja", "name": "Alexandre Pantoja", "record": null, "note": "Former champion"},
+        {"rank": 10, "athleteSlug": "joshua-van", "name": "Joshua Van", "record": null, "note": null}
+      ]
+    },
+    {
+      "slug": "light-heavyweight",
+      "title": "Light Heavyweight",
+      "gender": "Men",
+      "champion": "Alex Pereira",
+      "entries": [
+        {"rank": 1, "athleteSlug": "magomed-ankalaev", "name": "Magomed Ankalaev", "record": null, "note": null},
+        {"rank": 2, "athleteSlug": "jiri-prochazka", "name": "Jiri Prochazka", "record": null, "note": "UFC 327 main event"},
+        {"rank": 3, "athleteSlug": "carlos-ulberg", "name": "Carlos Ulberg", "record": null, "note": "UFC 327 main event"},
+        {"rank": 4, "athleteSlug": "khalil-rountree-jr", "name": "Khalil Rountree Jr.", "record": null, "note": null},
+        {"rank": 5, "athleteSlug": "jan-blachowicz", "name": "Jan Blachowicz", "record": null, "note": null},
+        {"rank": 6, "athleteSlug": "azamat-murzakanov", "name": "Azamat Murzakanov", "record": null, "note": null},
+        {"rank": 7, "athleteSlug": "jamahal-hill", "name": "Jamahal Hill", "record": null, "note": null},
+        {"rank": 8, "athleteSlug": "bogdan-guskov", "name": "Bogdan Guskov", "record": null, "note": null},
+        {"rank": 9, "athleteSlug": "volkan-oezdemir", "name": "Volkan Oezdemir", "record": null, "note": null},
+        {"rank": 10, "athleteSlug": "dominick-reyes", "name": "Dominick Reyes", "record": null, "note": null}
+      ]
+    },
+    {
+      "slug": "middleweight",
+      "title": "Middleweight",
+      "gender": "Men",
+      "champion": "Khamzat Chimaev",
+      "entries": [
+        {"rank": 1, "athleteSlug": "dricus-du-plessis", "name": "Dricus Du Plessis", "record": null, "note": "Former champion"},
+        {"rank": 2, "athleteSlug": "nassourdine-imavov", "name": "Nassourdine Imavov", "record": null, "note": null},
+        {"rank": 3, "athleteSlug": "sean-strickland", "name": "Sean Strickland", "record": null, "note": "Title challenger"},
+        {"rank": 4, "athleteSlug": "brendan-allen", "name": "Brendan Allen", "record": null, "note": null},
+        {"rank": 5, "athleteSlug": "caio-borralho", "name": "Caio Borralho", "record": null, "note": null},
+        {"rank": 6, "athleteSlug": "joe-pyfer", "name": "Joe Pyfer", "record": null, "note": null},
+        {"rank": 7, "athleteSlug": "anthony-hernandez", "name": "Anthony Hernandez", "record": null, "note": null},
+        {"rank": 8, "athleteSlug": "reinier-de-ridder", "name": "Reinier de Ridder", "record": null, "note": null},
+        {"rank": 9, "athleteSlug": "israel-adesanya", "name": "Israel Adesanya", "record": null, "note": "Former champion"},
+        {"rank": 10, "athleteSlug": "robert-whittaker", "name": "Robert Whittaker", "record": null, "note": "Former champion"}
+      ]
+    },
+    {
+      "slug": "heavyweight",
+      "title": "Heavyweight",
+      "gender": "Men",
+      "champion": "Tom Aspinall",
+      "entries": [
+        {"rank": 1, "athleteSlug": "ciryl-gane", "name": "Ciryl Gane", "record": null, "note": "Former interim champion"},
+        {"rank": 2, "athleteSlug": "alexander-volkov", "name": "Alexander Volkov", "record": null, "note": null},
+        {"rank": 3, "athleteSlug": "sergei-pavlovich", "name": "Sergei Pavlovich", "record": null, "note": null},
+        {"rank": 4, "athleteSlug": "waldo-cortes-acosta", "name": "Waldo Cortes Acosta", "record": null, "note": null},
+        {"rank": 5, "athleteSlug": "curtis-blaydes", "name": "Curtis Blaydes", "record": null, "note": "Featured at UFC 327"},
+        {"rank": 6, "athleteSlug": "serghei-spivac", "name": "Serghei Spivac", "record": null, "note": null},
+        {"rank": 7, "athleteSlug": "rizvan-kuniev", "name": "Rizvan Kuniev", "record": null, "note": null},
+        {"rank": 8, "athleteSlug": "derrick-lewis", "name": "Derrick Lewis", "record": null, "note": null},
+        {"rank": 9, "athleteSlug": "ante-delija", "name": "Ante Delija", "record": null, "note": null},
+        {"rank": 10, "athleteSlug": "tyrell-fortune", "name": "Tyrell Fortune", "record": null, "note": null}
+      ]
+    },
+    {
+      "slug": "womens-pound-for-pound",
+      "title": "Women's Pound-for-Pound",
+      "gender": "Women",
+      "champion": "Valentina Shevchenko",
+      "entries": [
+        {"rank": 1, "athleteSlug": "valentina-shevchenko", "name": "Valentina Shevchenko", "record": null, "note": "Champion"},
+        {"rank": 2, "athleteSlug": "kayla-harrison", "name": "Kayla Harrison", "record": null, "note": "Champion"},
+        {"rank": 3, "athleteSlug": "zhang-weili", "name": "Zhang Weili", "record": null, "note": "Champion"},
+        {"rank": 4, "athleteSlug": "natalia-silva", "name": "Natalia Silva", "record": null, "note": null},
+        {"rank": 5, "athleteSlug": "manon-fiorot", "name": "Manon Fiorot", "record": null, "note": null},
+        {"rank": 6, "athleteSlug": "mackenzie-dern", "name": "Mackenzie Dern", "record": null, "note": null},
+        {"rank": 7, "athleteSlug": "alexa-grasso", "name": "Alexa Grasso", "record": null, "note": "Former champion"},
+        {"rank": 8, "athleteSlug": "erin-blanchfield", "name": "Erin Blanchfield", "record": null, "note": null},
+        {"rank": 9, "athleteSlug": "julianna-pena", "name": "Julianna Pena", "record": null, "note": "Former champion"},
+        {"rank": 10, "athleteSlug": "tatiana-suarez", "name": "Tatiana Suarez", "record": null, "note": null}
+      ]
+    },
+    {
+      "slug": "womens-flyweight",
+      "title": "Women's Flyweight",
+      "gender": "Women",
+      "champion": "Valentina Shevchenko",
+      "entries": [
+        {"rank": 1, "athleteSlug": "natalia-silva", "name": "Natalia Silva", "record": null, "note": null},
+        {"rank": 2, "athleteSlug": "manon-fiorot", "name": "Manon Fiorot", "record": null, "note": null},
+        {"rank": 3, "athleteSlug": "alexa-grasso", "name": "Alexa Grasso", "record": null, "note": "Former champion"},
+        {"rank": 4, "athleteSlug": "erin-blanchfield", "name": "Erin Blanchfield", "record": null, "note": null},
+        {"rank": 5, "athleteSlug": "maycee-barber", "name": "Maycee Barber", "record": null, "note": null},
+        {"rank": 6, "athleteSlug": "rose-namajunas", "name": "Rose Namajunas", "record": null, "note": "Former champion"},
+        {"rank": 7, "athleteSlug": "jasmine-jasudavicius", "name": "Jasmine Jasudavicius", "record": null, "note": null},
+        {"rank": 8, "athleteSlug": "tracy-cortez", "name": "Tracy Cortez", "record": null, "note": null},
+        {"rank": 9, "athleteSlug": "karine-silva", "name": "Karine Silva", "record": null, "note": null},
+        {"rank": 10, "athleteSlug": "miranda-maverick", "name": "Miranda Maverick", "record": null, "note": null}
+      ]
+    },
+    {
+      "slug": "womens-bantamweight",
+      "title": "Women's Bantamweight",
+      "gender": "Women",
+      "champion": "Kayla Harrison",
+      "entries": [
+        {"rank": 1, "athleteSlug": "julianna-pena", "name": "Julianna Pena", "record": null, "note": "Former champion"},
+        {"rank": 2, "athleteSlug": "raquel-pennington", "name": "Raquel Pennington", "record": null, "note": "Former champion"},
+        {"rank": 3, "athleteSlug": "norma-dumont", "name": "Norma Dumont", "record": null, "note": null},
+        {"rank": 4, "athleteSlug": "ketlen-vieira", "name": "Ketlen Vieira", "record": null, "note": null},
+        {"rank": 5, "athleteSlug": "yana-santos", "name": "Yana Santos", "record": null, "note": null},
+        {"rank": 6, "athleteSlug": "ailin-perez", "name": "Ailin Perez", "record": null, "note": null},
+        {"rank": 7, "athleteSlug": "irene-aldana", "name": "Irene Aldana", "record": null, "note": null},
+        {"rank": 8, "athleteSlug": "karol-rosa", "name": "Karol Rosa", "record": null, "note": null},
+        {"rank": 9, "athleteSlug": "macy-chiasson", "name": "Macy Chiasson", "record": null, "note": null},
+        {"rank": 10, "athleteSlug": "jacqueline-cavalcanti", "name": "Jacqueline Cavalcanti", "record": null, "note": null}
+      ]
+    }
+  ]
+}

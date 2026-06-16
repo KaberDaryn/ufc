@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>UFC App Assignment 7 Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.5; color: #111; }
+    h1, h2 { color: #111827; }
+    code, pre { background: #f3f4f6; padding: 2px 5px; border-radius: 4px; }
+    pre { padding: 14px; overflow: auto; }
+    ul { margin-top: 6px; }
+    .box { border: 1px solid #d1d5db; border-radius: 10px; padding: 16px; margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <h1>UFC App: Assignment 7</h1>
+  <p><strong>Course:</strong> Cross-platform Mobile Development</p>
+  <p><strong>Focus:</strong> Chapter 15 Local Database and Chapter 16 Firebase Cloud.</p>
+
+  <div class="box">
+    <h2>Chapter 15: Local Database</h2>
+    <p>The app now uses Drift and SQLite for structured local persistence.</p>
+    <ul>
+      <li>Saved reminders are stored in SQLite.</li>
+      <li>Favorite events, athletes, and articles are stored in SQLite.</li>
+      <li>Search history is stored in SQLite.</li>
+      <li>An offline cache table stores JSON payload records for future offline support.</li>
+    </ul>
+    <p>Main files: <code>ufc_database.dart</code>, <code>local_saved_repository.dart</code>, <code>saved_items_controller.dart</code>.</p>
+  </div>
+
+  <div class="box">
+    <h2>Chapter 16: Firebase Cloud</h2>
+    <p>The app adds Firebase Auth and Cloud Firestore features through the existing Provider architecture.</p>
+    <ul>
+      <li><code>/auth</code>: email/password sign in and registration.</li>
+      <li><code>/profile</code>: cloud user profile and cloud favorites preview.</li>
+      <li><code>/chat</code>: global UFC Fan Chat.</li>
+      <li><code>/events/:eventSlug/chat</code>: event-specific Live Chat.</li>
+      <li><code>users/{uid}/favorites</code>: Firestore cloud favorites sync.</li>
+    </ul>
+    <p>Firebase is configured for the <code>ufc-app-assignment7</code> project through FlutterFire CLI. The generated config files are included in the submission. The project can be reconfigured later with <code>flutterfire configure</code> or Firebase <code>--dart-define</code> values documented in <code>docs/assignment7_firebase_setup.md</code>.</p>
+  </div>
+
+  <div class="box">
+    <h2>Architecture</h2>
+    <pre>Screen -> Controller -> Repository -> Drift/Firebase/Network</pre>
+    <p>The project keeps Provider and ChangeNotifier instead of mixing in Riverpod.</p>
+  </div>
+
+  <div class="box">
+    <h2>Verification</h2>
+    <pre>flutter analyze
+flutter test
+flutter build apk --debug</pre>
+  </div>
+</body>
+</html>

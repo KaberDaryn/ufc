@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "ufc-327",
+    "title": "UFC 327: Prochazka vs Ulberg",
+    "subtitle": "Light Heavyweight Championship",
+    "status": "Upcoming",
+    "city": "Miami, Florida",
+    "venue": "Kaseya Center",
+    "date": "2026-04-11T23:00:00Z",
+    "headline": "Jiri Prochazka and Carlos Ulberg battle for the light heavyweight crown in Miami.",
+    "summary": "UFC 327 leads the official UFC snapshot with a title-fight main event, contender stakes and strong editorial coverage across the whole card.",
+    "sourceUrl": "https://www.ufc.com/event/ufc-327",
+    "watchUrl": "https://www.ufc.com/watch",
+    "ticketUrl": "https://www.ufc.com/event/ufc-327",
+    "imageUrl": "https://ufc.com/images/styles/background_image_sm/s3/2026-04/041126-ufc-327-prochazka-vs-ulberg-EVENT-ART_0.jpg?h=d1cb525d&itok=GMTk86v-",
+    "relatedNewsSlugs": [
+      "official-weigh-results-ufc-327-prochazka-vs-ulberg",
+      "ufc-tonight-fight-fight-preview-ufc-327-prochazka-vs-ulberg",
+      "ever-changing-light-heavyweight-throne-who-will-claim-it-ufc-327",
+      "jiri-prochazka-ready-for-the-hunt-ufc-327"
+    ],
+    "mediaSlugs": [
+      "how-to-watch-ufc-327",
+      "ufc-327-embedded-episode-6"
+    ],
+    "bouts": [
+      {
+        "redCorner": "Jiri Prochazka",
+        "blueCorner": "Carlos Ulberg",
+        "division": "Light Heavyweight Title",
+        "isMainCard": true
+      },
+      {
+        "redCorner": "Curtis Blaydes",
+        "blueCorner": "Jailton Almeida",
+        "division": "Heavyweight",
+        "isMainCard": true
+      },
+      {
+        "redCorner": "Cub Swanson",
+        "blueCorner": "Jean Silva",
+        "division": "Featherweight",
+        "isMainCard": true
+      }
+    ]
+  },
+  {
+    "slug": "ufc-fight-night-april-18-2026",
+    "title": "UFC Fight Night: Burns vs Malott",
+    "subtitle": "Burns vs Malott",
+    "status": "Upcoming",
+    "city": "Winnipeg, Manitoba",
+    "venue": "Canada Life Centre",
+    "date": "2026-04-19T00:00:00Z",
+    "headline": "Gilbert Burns and Mike Malott headline a contender-driven Fight Night in Canada.",
+    "summary": "Winnipeg carries the next official Fight Night stop, with a welterweight headliner and a co-main that matters in the women's flyweight race.",
+    "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-april-18-2026",
+    "watchUrl": "https://www.ufc.com/watch",
+    "ticketUrl": "https://www.ufc.com/event/ufc-fight-night-april-18-2026",
+    "imageUrl": "https://ufc.com/images/styles/background_image_sm/s3/2026-03/041826-ufc-fight-night-burns-vs-malott-EVENT-ART.jpg?h=d1cb525d&itok=vFH1UhdL",
+    "relatedNewsSlugs": [
+      "how-watch-and-stream-ufc"
+    ],
+    "mediaSlugs": [
+      "fight-pass-featured-archive"
+    ],
+    "bouts": [
+      {
+        "redCorner": "Gilbert Burns",
+        "blueCorner": "Mike Malott",
+        "division": "Welterweight",
+        "isMainCard": true
+      },
+      {
+        "redCorner": "Alexa Grasso",
+        "blueCorner": "Natalia Silva",
+        "division": "Flyweight",
+        "isMainCard": true
+      }
+    ]
+  },
+  {
+    "slug": "ufc-fight-night-april-25-2026",
+    "title": "UFC Fight Night: Sterling vs Zalal",
+    "subtitle": "Sterling vs Zalal",
+    "status": "Upcoming",
+    "city": "Las Vegas, Nevada",
+    "venue": "UFC Apex",
+    "date": "2026-04-26T00:00:00Z",
+    "headline": "An Apex main event built around elite movement, pace and tactical adjustments.",
+    "summary": "The April 25 Apex card broadens the events feed beyond one pay-per-view and helps the mobile app feel like a real UFC schedule product.",
+    "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-april-25-2026",
+    "watchUrl": "https://www.ufc.com/watch",
+    "ticketUrl": "https://www.ufc.com/event/ufc-fight-night-april-25-2026",
+    "imageUrl": "https://ufc.com/images/styles/background_image_xl/s3/2026-04/042526-ufc-fight-night-sterling-vs-zalal-EVENT-ART.jpg?h=d1cb525d&itok=7xi1z7Pq",
+    "relatedNewsSlugs": [
+      "how-watch-and-stream-ufc"
+    ],
+    "mediaSlugs": [
+      "fight-pass-featured-archive"
+    ],
+    "bouts": [
+      {
+        "redCorner": "Aljamain Sterling",
+        "blueCorner": "Youssef Zalal",
+        "division": "Featherweight",
+        "isMainCard": true
+      },
+      {
+        "redCorner": "Iasmin Lucindo",
+        "blueCorner": "Amanda Lemos",
+        "division": "Strawweight",
+        "isMainCard": true
+      }
+    ]
+  },
+  {
+    "slug": "ufc-328",
+    "title": "UFC 328: Chimaev vs Strickland",
+    "subtitle": "Middleweight Championship",
+    "status": "Announced",
+    "city": "Newark, New Jersey",
+    "venue": "Prudential Center",
+    "date": "2026-05-10T01:00:00Z",
+    "headline": "Champion Khamzat Chimaev defends against Sean Strickland in Newark.",
+    "summary": "UFC 328 continues the championship arc in the official schedule and gives the app a second deep-link-ready PPV destination.",
+    "sourceUrl": "https://www.ufc.com/event/ufc-328",
+    "watchUrl": "https://www.ufc.com/watch",
+    "ticketUrl": "https://www.ufc.com/event/ufc-328",
+    "imageUrl": "https://ufc.com/images/styles/background_image_xl_2x/s3/2026-04/050926-ufc-329-chimaev-vs-strickland-EVENT-ART.jpg?h=d1cb525d&itok=CJ--xbhB",
+    "relatedNewsSlugs": [
+      "middleweight-championship-battle-between-c-khamzat-chimaev-and-3-sean-strickland-headlines-ufc"
+    ],
+    "mediaSlugs": [
+      "fight-pass-featured-archive"
+    ],
+    "bouts": [
+      {
+        "redCorner": "Khamzat Chimaev",
+        "blueCorner": "Sean Strickland",
+        "division": "Middleweight Title",
+        "isMainCard": true
+      }
+    ]
+  }
+]

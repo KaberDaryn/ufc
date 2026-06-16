@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "how-to-watch-ufc-327",
+    "title": "How To Watch UFC 327",
+    "label": "Guide",
+    "duration": "Live & PPV",
+    "type": "guide",
+    "summary": "Broadcast windows, pay-per-view routes and streaming options for UFC 327 in one official-style guide block.",
+    "sourceUrl": "https://www.ufc.com/watch",
+    "imageUrl": "https://ufc.com/images/styles/background_image_sm/s3/2026-04/041126-ufc-327-prochazka-vs-ulberg-EVENT-ART_0.jpg?h=d1cb525d&itok=GMTk86v-"
+  },
+  {
+    "slug": "ufc-327-embedded-episode-6",
+    "title": "UFC 327 Embedded: Episode 6",
+    "label": "Video",
+    "duration": "9 min",
+    "type": "video",
+    "summary": "The final Embedded episode captures the last training sessions, the ceremonial build-up and the weigh-in atmosphere before fight night.",
+    "sourceUrl": "https://www.ufc.com/watch",
+    "imageUrl": "https://ufc.com/images/styles/card/s3/image/2026-04/041126-UFC-327-Weigh-In-hero.jpg?itok=iJwbfvZA"
+  },
+  {
+    "slug": "fight-pass-featured-archive",
+    "title": "Fight Pass Featured Archive",
+    "label": "Fight Pass",
+    "duration": "Library",
+    "type": "archive",
+    "summary": "Classic cards, athlete collections and evergreen viewing blocks turn the watch screen into a deeper UFC media hub.",
+    "sourceUrl": "https://www.ufcfightpass.com/",
+    "imageUrl": "https://ufc.com/images/styles/apps_and_games_logo/s3/2020-07/UFC_FIGHTPASS_HOR_COLOR_RGB-Layers.png?itok=z-rqZ_Oa"
+  },
+  {
+    "slug": "official-results-fury-vs-makhmudov",
+    "title": "Official Results | Fury vs Makhmudov",
+    "label": "Results",
+    "duration": "Live recap",
+    "type": "show",
+    "summary": "A real official results card gives the watch section a current editorial block instead of a generic placeholder tile.",
+    "sourceUrl": "https://www.ufc.com/news/fury-vs-makhmudov-official-results-zuffa-boxing-conor-benn-breyon-gorham",
+    "imageUrl": "https://ufc.com/images/styles/card/s3/2026-04/Conor-benn-Face-off-low-angle.jpg?itok=T9p0QN9R"
+  }
+]

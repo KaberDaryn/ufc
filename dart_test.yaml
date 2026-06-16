@@ -1,0 +1,22 @@
+# dart_test.yaml
+#
+# Required by golden_toolkit (Chapter 18 – Golden Tests).
+# This file registers "golden" as a known test tag so that:
+#
+#   1. testGoldens() tests are tagged automatically.
+#   2. You can run only golden tests from the command-line:
+#
+#        flutter test --tags golden
+#
+#   3. You can exclude golden tests (they can be slow) with:
+#
+#        flutter test --exclude-tags golden
+#
+# To generate / update golden PNG files, run:
+#
+#   flutter test --update-goldens test/chapter_18_golden_test.dart
+#
+# See: https://pub.dev/packages/golden_toolkit
+
+tags:
+  golden:

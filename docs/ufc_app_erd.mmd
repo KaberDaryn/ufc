@@ -1,0 +1,99 @@
+erDiagram
+    APP_USER ||--o{ SEARCH_HISTORY : searches
+    APP_USER ||--o{ FAVORITE : saves
+    WEIGHT_CLASS ||--o{ FIGHTER : classifies
+    VENUE ||--o{ UFC_EVENT : hosts
+    UFC_EVENT ||--|{ FIGHT : contains
+    WEIGHT_CLASS ||--o{ FIGHT : classifies
+    FIGHT ||--|{ FIGHT_PARTICIPANT : has_participants
+    FIGHTER ||--o{ FIGHT_PARTICIPANT : participates_in
+    FIGHTER ||--o{ FAVORITE : is_favorited_as
+    UFC_EVENT ||--o{ FAVORITE : is_favorited_as
+    FIGHTER ||--o{ FIGHT : wins
+
+    APP_USER {
+        int user_id PK
+        string username
+        string email
+        datetime created_at
+        int selected_tab_index
+        string theme_mode
+    }
+
+    WEIGHT_CLASS {
+        int weight_class_id PK
+        string name
+        decimal min_weight
+        decimal max_weight
+        string gender
+    }
+
+    FIGHTER {
+        int fighter_id PK
+        int weight_class_id FK
+        string full_name
+        string nickname
+        string image_url
+        string record
+        int wins
+        int losses
+        int draws
+        string height
+        string weight
+        string reach
+        string stance
+        string country
+    }
+
+    VENUE {
+        int venue_id PK
+        string name
+        string city
+        string country
+        int capacity
+    }
+
+    UFC_EVENT {
+        int event_id PK
+        int venue_id FK
+        string name
+        date event_date
+        string status
+        string poster_url
+    }
+
+    FIGHT {
+        int fight_id PK
+        int event_id FK
+        int weight_class_id FK
+        int winner_fighter_id FK
+        int scheduled_rounds
+        string status
+        string method
+        int result_round
+        string result_time
+    }
+
+    FIGHT_PARTICIPANT {
+        int fight_participant_id PK
+        int fight_id FK
+        int fighter_id FK
+        string corner
+        string result
+    }
+
+    FAVORITE {
+        int favorite_id PK
+        int user_id FK
+        int fighter_id FK
+        int event_id FK
+        datetime created_at
+    }
+
+    SEARCH_HISTORY {
+        int search_id PK
+        int user_id FK
+        string query_text
+        string search_type
+        datetime searched_at
+    }

@@ -228,3 +228,8 @@ Create it with:
 ```powershell
 .\submission\prepare_assignment7_zip.ps1
 ```
+git clone https://github.com/KaberDaryn/ufc.git
+cd ufc
+flutter pub get
+flutter test
+flutter run
